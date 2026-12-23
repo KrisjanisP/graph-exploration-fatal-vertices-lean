@@ -1,0 +1,137 @@
+{
+  "status": "kernel_checked",
+  "checked_utc": "2026-12-23T17:36:30+00:00",
+  "lean": "Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+  "external_kernels": {
+    "theorems": 24794,
+    "accepted_by": {
+      "leanchecker": "accepted",
+      "leanchecker-paranoid": "accepted",
+      "lean4lean": "checked 32869 declarations",
+      "nanoda_bin": "accepted",
+      "con-leche": "con-leche: accepted 32868 declarations (--verified)",
+      "con-ron": "con-ron: accepted 32868 declarations (--verified)"
+    }
+  },
+  "results": {
+    "arrival_strategy": {
+      "paper": "Theorem 1.2, the strategy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "arrival_optimal": {
+      "paper": "Theorem 1.2, the values (a)-(e)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "coverage_strategy": {
+      "paper": "Theorem 1.3, the strategy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "coverage_optimal": {
+      "paper": "Theorem 1.3, the values, the bound for every n and the rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "coverage_rewards": {
+      "paper": "Section 4.2, rewards",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "arrival_tree": {
+      "paper": "Section 4.1, trees",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "coverage_tree": {
+      "paper": "Corollary 4.1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "arrival_convergence": {
+      "paper": "Theorem 5.2 for c = 1, and with a weaker base for c >= 2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "arrival_numerical_bound": {
+      "paper": "Theorem 5.2, the bound for maximum degree 3 and c = 1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "packages": {
+    "mathlib": "4dcd48f9a8a6bc61472af7148f179a36c4b47c75",
+    "plausible": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de",
+    "LeanSearchClient": "c61286b7b63cbfd563b28e11e81d0a18233a044a",
+    "importGraph": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722",
+    "proofwidgets": "16259c0d07d61ee37d999d05b5cf96338b8daa11",
+    "aesop": "7d11bfa88558f8d3d90afdf6bd877ed70001498d",
+    "Qq": "b0256621cb88178e9ad932a53633077b3029e621",
+    "batteries": "b10a69d76de0195db7f9a961d09a83b4fc77fd02",
+    "Cli": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b"
+  },
+  "sources_sha256": {
+    "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+    "lakefile.toml": "b68aa6036e57f4a8111a2eeeb5028bf0af6a581d7fb724af419aef812aa11cc5",
+    "lake-manifest.json": "b478c7868c835b90ed76ef5fbc37ed15527e97af79b133acccb6d216330760a1",
+    "statement.tex": "d579c948ccddf3365af815d47e33d78cf0410a0baaf93bb9072bcb962e6bdb87",
+    "check.py": "8b9f01278651d50b77fd6fa017d7060879c5670a99f0ebb7e17ba461f8a0f7e4",
+    "FatalVertices.lean": "ad8f48deed79e253766cb0817d9062a4ca5496fa074467a7f28b8973142046f8",
+    "Audit.lean": "e31b17993a5fade1744e268dddb12e22233c67ab1a57fc13683ad94145e25b4a",
+    "FatalVertices/Average.lean": "1abc78fa9225c99bb2e2c5fc99e58749bb9754bada695dcf99e64b33761b8711",
+    "FatalVertices/Biased.lean": "584e14960e563fb9885f677ce612a953225f1fb173e0fe3ff1a8067cb2637283",
+    "FatalVertices/Blocks.lean": "18c98ccebf1563d23ea01c99d8f12ad86e9a81086a467179acf5525b9e725310",
+    "FatalVertices/Boundary.lean": "e4294d8aa8eba367db311ded2d7669b896599c4984fe984dc1af7771fb65066c",
+    "FatalVertices/Cactus.lean": "c202e6b2f505b050b4ea076a54ecac3b427a72638270ea854d9cdcab9677c394",
+    "FatalVertices/Coins.lean": "4bdfecf3246489e575b783edc8e0e7f7a80171b6d7df71ab3470fe4c5c071a62",
+    "FatalVertices/Convergence.lean": "856de0af5b1455efe68685a60da157d2d17e522f8ff711462b51b5802eacb0b0",
+    "FatalVertices/Corridors.lean": "e6d243c3bcc27ee4ba2c7653af2a87bb32b4ac4657ac317632a9905c725b9209",
+    "FatalVertices/Geometric.lean": "fd3ffb1bb5c39c49dbcbfede54365bf86c8d28467b06f53c9e44ca6f37970279",
+    "FatalVertices/Guarantee.lean": "05e9ea612ee41170e53269c13cc92e860eaa6369214286bc220af3c57f2b15f8",
+    "FatalVertices/Iso.lean": "d2e716ea63039c37b0adc776c64a80c2f40adbf02bc13a1b6d40714f31d8f956",
+    "FatalVertices/Layout.lean": "a44c290fc2ba0c7cfb4c2d3140b586be4d008ad8feff0cb8116045ce0dbb141a",
+    "FatalVertices/LowerBound.lean": "111c19ebd9c54177905e97eff87c019f863b7855e66526018b33933b9e7834e1",
+    "FatalVertices/Main.lean": "adffedc11e871ca7677a6e82c902e9e839cb6328da2432cb2df8cda498a5574a",
+    "FatalVertices/Merge.lean": "6dfbfc863ea555d0b69354ba39461d7bccff22188338255d4d4ea8463dd7a3ae",
+    "FatalVertices/Model.lean": "7fa190db9875e0702f2c5d531e50e9868f0a5369bd22cb4d935ddc86efba51d2",
+    "FatalVertices/PathInstance.lean": "8c28515bcfa0763f17b31f5aa35ae94b72a0921f2dc6ebe41953dbad6abf877b",
+    "FatalVertices/Planar.lean": "fa68e74f1b7af9ecb566fe43db85ff810b0119bbf1081a2682b37dd7d2886684",
+    "FatalVertices/Potential.lean": "aebc9909a081f137aba725b4a1e342897bfce6745799cb5caf0cbbab8844035e",
+    "FatalVertices/Realise.lean": "d33315720a282e6abf543542b59b8121b27e72ba0d0daff77e0b8aa26b4f046b",
+    "FatalVertices/Replay.lean": "3d47816de753a0c6e36f51c93b5d1dab2901220d825e142bce15063a5c6459e9",
+    "FatalVertices/Routes.lean": "74993e27109ed4ca058262b78110229a582ed7c0836d3a9d0390ffda33e2478a",
+    "FatalVertices/Search.lean": "51503522ed1d078003a3fe80b761e4097901373d73ea25710a3cd508a79bfd60",
+    "FatalVertices/Trees.lean": "e9a96b5671b5a8e922cb18d6b909b02138b76e66f5f76849432b1532be61cbda",
+    "FatalVertices/UpperBound.lean": "f89dc1e055ccc9f1a64325f0addcce63bbe01384bf37a3634b07c547557c3791",
+    "FatalVertices/Values.lean": "489f3a8b353ad208828a119e3a550561744c9ea0417c49734275a130e0dc402b",
+    "FatalVertices/Walk.lean": "70ad68cd285f08c47469a8d93d985cfcfe49a8f3c26184b2bcafdebdaf7a871e"
+  }
+}

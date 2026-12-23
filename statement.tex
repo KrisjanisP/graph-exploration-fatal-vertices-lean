@@ -1,0 +1,37 @@
+\begin{theorem}[Arrival]\label{thm:optimal}
+There is a strategy that reaches the target with probability at least
+\(2^{-d}\) on every instance, and that always reaches the target or is
+captured within \(2|E(G)|\) moves. Moreover, for fixed integers
+\(c\ge1\), \(\Delta\ge3\) and \(k\ge0\) we have
+\[
+  \inf_{n\ge c+2} V_n=\lim_{n\to\infty}V_n=2^{-D},
+\]
+where
+\begin{enumerate}[label=\textup{(\alph*)},nosep]
+\item \(D=\Delta c\) for graphs of maximum degree at most \(\Delta\),
+\item \(D=c+k\) for graphs of cycle rank at most \(k\),
+\item \(D=\min\{\Delta c,\,c+k\}\) for graphs that satisfy both
+conditions,
+\item \(D=2c\) for cacti,
+\item \(D=c+\min\{c,k\}\) for cacti of cycle rank at most \(k\).
+\end{enumerate}
+In \textup{(d)} and \textup{(e)} the value of \(D\) stays the same if the
+maximum degree is also required to be at most \(\Delta\). All these
+statements remain true if only planar graphs are allowed.
+\end{theorem}
+
+\begin{theorem}[Coverage]\label{thm:coverage}
+There is a strategy that does not use a target and that, on every
+instance, visits each fixed vertex \(v\in K\) with probability at least
+\(2^{-d}\). For each of the classes in Theorem~\ref{thm:optimal}, with
+the same exponent \(D\),
+\[
+  \inf_{n\ge c+1} W_n=\lim_{n\to\infty}W_n=2^{-D}.
+\]
+For every \(n\ge c+1\) we have
+\[
+  W_n\ \ge\ 2^{-D}+\frac{1-2^{-D}}{n-c},
+\]
+and \(W_n-2^{-D}=O((\log n)/n)\) if \(c\), \(\Delta\) and \(k\) are
+fixed.
+\end{theorem}
