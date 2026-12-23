@@ -111,8 +111,8 @@ After the first command one can also run `python3 check.py --kernels`. This buil
 
 ## Use of AI
 
-The Lean code was written by an AI system under the direction of the author. The definitions and the statements were compared with the paper in two separate reviews by AI systems. The author is responsible for the content.
+The Lean code was written by an AI system under the direction of the author. The definitions and the statements were compared with the paper in three separate reviews by AI systems. The author is responsible for the content.
 
 ## Licence and citation
 
-The files are available under the [Apache License 2.0](LICENSE). To cite them, see [`CITATION.cff`](CITATION.cff).
+The files are available under the [Apache License 2.0](LICENSE). Version 1.0.0 is archived at Zenodo with the DOI [10.5281/zenodo.25584129](https://doi.org/10.5281/zenodo.25584129). To cite it, see [`CITATION.cff`](CITATION.cff).
